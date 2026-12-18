@@ -9,7 +9,7 @@ const en: Testi = {
     },
     contatti: {
       titolo: 'Contact — Aurelio Cecchi',
-      descrizione: "Get in touch about a process to automate, an integration, or a Salesforce project. I reply to everyone, usually within a few business days.",
+      descrizione: "Get in touch about a process to automate, an integration, or a Salesforce project. I usually reply within a few business days.",
     },
     progetto: {
       titolo: 'Case study: content architecture for physiotherapist mobility in Europe',
@@ -269,7 +269,7 @@ const en: Testi = {
 
   contatti: {
     titolo: 'Get in touch',
-    testo: "Got a process that still runs by hand, a tool that doesn't talk to the others, or a Salesforce project you'd like to discuss? Write to me below. I reply to everyone.",
+    testo: "Got a process that still runs by hand, a tool that doesn't talk to the others, or a Salesforce project you'd like to discuss? Write to me below.",
     etichettaEmail: 'Email',
     bottone: 'Send an email',
     voci: [

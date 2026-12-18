@@ -59,7 +59,7 @@ const it = {
     },
     contatti: {
       titolo: 'Contatti — Aurelio Cecchi',
-      descrizione: 'Scrivimi per parlare di un processo da automatizzare, un’integrazione o un progetto Salesforce. Rispondo a tutti, di solito entro pochi giorni lavorativi.',
+      descrizione: 'Scrivimi per parlare di un processo da automatizzare, un’integrazione o un progetto Salesforce. Di solito rispondo entro pochi giorni lavorativi.',
     },
     progetto: {
       titolo: 'Case study: architettura dei contenuti per la mobilità dei fisioterapisti in Europa',
@@ -327,7 +327,7 @@ const it = {
 
   contatti: {
     titolo: 'Scriviamoci',
-    testo: 'Se hai un processo che gira a mano, uno strumento che non si parla con gli altri, o un progetto Salesforce di cui vorresti discutere, scrivimi direttamente qui sotto. Rispondo a tutti.',
+    testo: 'Se hai un processo che gira a mano, uno strumento che non si parla con gli altri, o un progetto Salesforce di cui vorresti discutere, scrivimi direttamente qui sotto.',
     etichettaEmail: 'Email',
     bottone: 'Scrivi un’email',
     voci: [

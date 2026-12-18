@@ -568,14 +568,6 @@ main:focus { outline: none; }
 /* ---------- Profilo ---------- */
 
 .profilo .testo-lungo { max-width: 44rem; }
-.profilo .testo-lungo p:first-child {
-  font-family: var(--serif);
-  font-size: clamp(1.4rem, 1.15rem + 1.1vw, 1.9rem);
-  line-height: 1.34;
-  letter-spacing: -0.004em;
-  color: var(--inchiostro);
-}
-.profilo .testo-lungo p:first-child + p { margin-top: 1.6em; }
 
 /* ---------- Progetti (elenco in home) ---------- */
 

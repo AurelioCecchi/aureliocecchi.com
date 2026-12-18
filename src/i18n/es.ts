@@ -9,7 +9,7 @@ const es: Testi = {
     },
     contatti: {
       titolo: 'Contacto — Aurelio Cecchi',
-      descrizione: 'Escríbeme para hablar de un proceso que automatizar, una integración o un proyecto de Salesforce. Respondo a todos, normalmente en pocos días laborables.',
+      descrizione: 'Escríbeme para hablar de un proceso que automatizar, una integración o un proyecto de Salesforce. Normalmente respondo en pocos días laborables.',
     },
     progetto: {
       titolo: 'Caso de estudio: arquitectura de contenidos para la movilidad de fisioterapeutas en Europa',
@@ -269,7 +269,7 @@ const es: Testi = {
 
   contatti: {
     titolo: 'Escríbeme',
-    testo: 'Si tienes un proceso que se hace a mano, una herramienta que no se comunica con las demás, o un proyecto de Salesforce del que te gustaría hablar, escríbeme aquí abajo. Respondo a todos.',
+    testo: 'Si tienes un proceso que se hace a mano, una herramienta que no se comunica con las demás, o un proyecto de Salesforce del que te gustaría hablar, escríbeme aquí abajo.',
     etichettaEmail: 'Correo',
     bottone: 'Enviar un correo',
     voci: [
